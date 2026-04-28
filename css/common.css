@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 16px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa;
+  color: #212121;
+  line-height: 1.5;
+}
+
+/* list grey boxes categories ------------------------------------*/
+#categories {
+  padding: 0;
+}
+
+.item {
+  background-color: #f6f6fe;
+  border-radius: 4px;
+  list-style: none;
+  margin-bottom: 20px;
+}
+.item h2 {
+  padding: 10px 20px;
+  margin: 0;
+}
+.item ul {
+  padding: 0px 20px 10px 20px;
+}
+.item ul li {
+  border: 1px solid #808080;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  display: block;
+  list-style: none;
+  padding: 10px 15px;
+}
+
+/* Gallery ------------------------------------*/
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  margin: 24px 0;
+  padding: 0;
+}
+
+.gallery__item {
+  flex: 1 1 calc(33.333% - 16px);
+  min-width: 200px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.gallery__image {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery__image:hover {
+  transform: scale(1.05);
+}
+
+/* Forms ------------------------------------*/
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-radius: 4px;
+  max-width: 400px;
+}
+
+.login-form input,
+#name-input {
+  padding: 10px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  outline: none;
+}
+.login-form input:hover,
+#name-input:hover {
+  border-color: #000000;
+}
+.login-form input:active,
+#name-input:active {
+  border-color: #808080;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #333;
+}
+
+.login-form button,
+.change-color {
+  align-self: flex-start;
+  padding: 10px 20px;
+  background-color: #4e75ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.login-form button:hover,
+.change-color:hover {
+  background-color: #6c8cff;
+}
+#name-input {
+  width: 300px;
+}
+
+/* Boxes-------------------------------------- */
+#controls,
+#boxes {
+  background-color: #f6f6fe;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+#controls input {
+  padding: 10px;
+  border: 1px solid #808080;
+  border-radius: 8px;
+  text-align: center;
+  outline: none;
+  width: 100px;
+}
+
+#controls input:hover {
+  border: 1px solid #000000;
+}
+#controls input:active {
+  border: 1px solid #808080;
+}
+#controls button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+[data-create] {
+  background-color: #4e75ff;
+}
+[data-create]:hover {
+  background-color: #6c8cff;
+}
+[data-destroy] {
+  background-color: #ff4e4e;
+}
+[data-destroy]:hover {
+  background-color: #ff7070;
+}
+
+#boxes div {
+  float: left;
+  margin: 0 30px 30px 0;
+}
